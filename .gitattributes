@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.csv text eol=lf
+*.sh text eol=lf
+vendor/** linguist-vendored
+simulation/*.csv linguist-generated
+results/* linguist-generated
