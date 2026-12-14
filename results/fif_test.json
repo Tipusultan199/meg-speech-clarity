@@ -1,0 +1,78 @@
+{
+  "test": "Artificial MNE FIF + simulated audio, no human performance data",
+  "detected_channel": "STI 014",
+  "shapes": {
+    "xtiny": [
+      1,
+      2,
+      6,
+      128
+    ],
+    "tiny": [
+      1,
+      2,
+      12,
+      192
+    ],
+    "small": [
+      1,
+      2,
+      12,
+      384
+    ],
+    "base": [
+      1,
+      2,
+      12,
+      768
+    ],
+    "random": [
+      1,
+      2,
+      12,
+      768
+    ],
+    "omni": [
+      1,
+      2,
+      1,
+      512
+    ],
+    "power": [
+      1,
+      2,
+      942
+    ],
+    "raw50": [
+      1,
+      2,
+      157,
+      800
+    ],
+    "trf": [
+      1,
+      2,
+      8164
+    ],
+    "qc": [
+      1,
+      2,
+      5
+    ],
+    "mni": [
+      157,
+      8
+    ],
+    "scanner": [
+      157,
+      8
+    ],
+    "onsets": [
+      1,
+      2
+    ],
+    "channels": [
+      157
+    ]
+  }
+}
