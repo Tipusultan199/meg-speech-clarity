@@ -1,0 +1,52 @@
+{
+  "behavioral.zip": {
+    "url": "https://datadryad.org/api/v2/files/2720299/download",
+    "sha256": "aa3f1f5bc1d08baad1e0d7bd34fe47456b67ff3d32c7276b44bb7a7544b362d2",
+    "size": 228391
+  },
+  "Codes.zip": {
+    "url": "https://datadryad.org/api/v2/files/2720300/download",
+    "sha256": "f350b5cf7bb012cea31079890248c976945c9cbc504b114729e703964acabab9",
+    "size": 228688
+  },
+  "meg_control.zip": {
+    "url": "https://datadryad.org/api/v2/files/2720305/download",
+    "sha256": "5a0e64cb0b01fa8e83b64e0304113782ae49ca4ea8e4287723333b08df93d4fc",
+    "size": 25067737589
+  },
+  "meg_main1.zip": {
+    "url": "https://datadryad.org/api/v2/files/2720307/download",
+    "sha256": "82f16e0ad1478f2209bd0be9850d01ac302dd95ccef9f7a10bbf663d17640d59",
+    "size": 30482344958
+  },
+  "meg_main2.zip": {
+    "url": "https://datadryad.org/api/v2/files/2720306/download",
+    "sha256": "68107cbe2ec236a06eec9115a1feb9141ac221c9d228167671ecf90a7477b2b0",
+    "size": 27747225279
+  },
+  "mri.zip": {
+    "url": "https://datadryad.org/api/v2/files/2720304/download",
+    "sha256": "d5ff2de88b9a9dc130895804b3c31fb8c179c093f3cc298bab1bbf2b2410491b",
+    "size": 11034425089
+  },
+  "README.md": {
+    "url": "https://datadryad.org/api/v2/files/2720311/download",
+    "sha256": "96ab1100857d37b9d7af9092d6ad71c84cb439f04cafd784c7d4a5a1dc8b1d62",
+    "size": 4365
+  },
+  "statistical.zip": {
+    "url": "https://datadryad.org/api/v2/files/2720302/download",
+    "sha256": "70340feb7426939b4efcddef02864258bc1bbdcc042cfa7f247a815529ca7aa1",
+    "size": 5057
+  },
+  "stimuli.zip": {
+    "url": "https://datadryad.org/api/v2/files/2720301/download",
+    "sha256": "8e26c8efd19f3f2d2f4a11d689ac8064183aeebc6c35ab4cfb1c9a2b8b446da5",
+    "size": 159617918
+  },
+  "TRFs.zip": {
+    "url": "https://datadryad.org/api/v2/files/2720303/download",
+    "sha256": "fde3776b725e2af9e3eb9ecad181e3066800906ee823e0c284070bed3e362106",
+    "size": 1176715233
+  }
+}
