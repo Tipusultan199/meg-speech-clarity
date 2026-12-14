@@ -1,0 +1,8 @@
+{
+  "leave_two_main_out_sets": 300,
+  "min_gap": 1.1181561996779388,
+  "max_gap": 1.3959339774557167,
+  "block_boot_low": 0.9295370370370372,
+  "block_boot_high": 1.6615787037037038,
+  "block_length": 6
+}
