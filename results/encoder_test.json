@@ -1,0 +1,34 @@
+{
+  "test": "simulated 16-second MEG epoch, no human prediction",
+  "torch": "2.10.0+cpu",
+  "device": "cpu",
+  "channels": 157,
+  "window_batch_matches_single_xtiny": true,
+  "last_layer_matches_public_forward": true,
+  "layer_by_width": {
+    "xtiny": [
+      6,
+      128
+    ],
+    "tiny": [
+      12,
+      192
+    ],
+    "small": [
+      12,
+      384
+    ],
+    "base": [
+      12,
+      768
+    ],
+    "random": [
+      12,
+      768
+    ],
+    "omni": [
+      1,
+      512
+    ]
+  }
+}
