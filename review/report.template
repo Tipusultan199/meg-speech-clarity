@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can MEG predict a change in speech clarity?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4f5;color:#163143;font:16px/1.57 system-ui,sans-serif}
+main{max-width:1120px;margin:auto;background:white}header,section,footer,nav{padding:30px clamp(18px,5vw,68px)}header{background:#102f43;color:#faffff;padding-top:48px}
+h1,h2,h3,p{margin:0 0 .65em}h1,h2{font-weight:600;letter-spacing:-.035em;line-height:1.14}h1{font-size:clamp(31px,4.4vw,52px);max-width:820px}h2{font-size:27px}h3{margin-top:26px;line-height:1.35}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#006d6b;margin-bottom:14px}
+header .kicker{color:#8adcd0}header p{color:#d6e7ec;max-width:810px}p{max-width:875px}
+section{border-top:1px solid #cbdce0}nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding-top:15px;padding-bottom:15px;background:#e4f2f1;font-size:14px}
+a,summary{cursor:pointer;color:#005b5c;font-weight:650;text-underline-offset:3px}
+.units{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:18px;padding:17px 0 5px;border-top:1px solid #446276;margin-top:22px}
+.units b{font-size:30px;display:block;color:#fff;letter-spacing:-.03em}.units div:first-child b{color:#83e3ce}.units div{font-size:14px}
+.note,footer{color:#455f69;font-size:14px}.accent{border-left:4px solid #06877c;padding:15px 20px;background:#f0f8f7;margin:18px 0}
+.scroll{overflow-x:auto;margin:12px 0 17px}table{font-size:13.5px;border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:9px;text-align:right;white-space:nowrap;border-bottom:1px solid #dfe8ea}th{background:#edf3f6;color:#264d61;font-weight:600}td:first-child,th:first-child{text-align:left}tr:hover td{background:#ecf9f4}
+.track{position:relative;min-width:125px;height:19px;background:linear-gradient(to right,#fff4ec 49.65%,#6c8796 49.65% 50.35%,#e6f4f0 50.35%)}.track span,.track b{position:absolute;background:#145474;top:9px;height:2px}
+.track b{width:8px;height:8px;top:6px;transform:translate(-50%);border-radius:50%}
+details{padding:12px 0;border-top:1px solid #dbe7e9}summary{font-size:15px}footer{background:#e7f0f2}code{overflow-wrap:anywhere;font-size:12px}
+@media(max-width:560px){.units{grid-template-columns:1fr 1fr}.units div:first-child{grid-column:1/-1}section{padding-top:24px}td,th{padding:7px}}
+@media print{body{background:white;font-size:10pt}nav,details{display:none}header,section,footer{padding:18px 0}header,header p,.units b,.units div:first-child b,header .kicker{background:white;color:#173a47}th,td{font-size:8pt;padding:4px}.track{min-width:90px}tr,.accent,h3{break-inside:avoid}h2,h3{break-after:avoid}.scroll{overflow:visible}*{print-color-adjust:exact}}
+</style></head><body><main>
+<header><div class="kicker">MEG &nbsp; / &nbsp; Speech perception &nbsp; / &nbsp; Study results</div>
+<h1>Can MEG predict a change in speech clarity?</h1>
+<p>Each estimate uses two presentations of degraded speech. The primary test holds out both the listener and the passage. It scores 900 changes in ratings from 25 primed listeners. The 12 controls also contribute to training and secondary analyses.</p>
+<div class="units"><div>Proposed model · MAE<b>$mae</b>95% interval $ci</div><div>Protocol median · MAE<b>$median</b>Training ratings only</div><div>UBM Base · MAE<b>$base</b>Last-layer change</div></div>
+</header>
+<nav><a href="#outcome">Main result</a><a href="#questions">Five questions</a><a href="#checks">Ablations</a><a href="#methods">Validity checks</a><a href="#tables">All comparisons</a></nav>
+<section id="outcome"><div class="kicker">Primary comparison</div><h2>Prediction error on new listeners and passages</h2>
+<p>Mean absolute error (MAE) is measured in points on the change in rating. Lower is better. A positive Δ MAE favors the proposed control-regularized paired kernel.</p>
+<div class="accent">$cmp_median $cmp_base Across $n primary comparisons, $pos favored the proposed method and $neg favored a reference at the 0.05 level after correction within the family. The remaining $neutral comparisons were inconclusive.</div>
+$primary
+<p class="note">Each dot marks the reference MAE minus proposed MAE. Horizontal lines show crossed 95% bootstrap intervals. ¹ A win means lower average absolute error for a listener. ² Two-sided listener sign flips with Holm adjustment over the primary family. The full table gives adjustment across all $tests tests.</p></section>
+<section id="questions"><div class="kicker">Research questions</div><h2>What the held-out predictions show</h2>
+<h3>1. Can neural features predict clarity?</h3>
+<p>Pretrained Base versus randomly initialized Base gave $neural The proposed model’s held-out R² was $r2. After removing additive listener and passage effects for scoring, its correlation with the observed changes was $corr.</p>
+<details><summary>Absolute clarity before and after the intervention</summary><p>Each probe predicts the rating for one presentation. Compared with its training-only null model, the first probe gave $first The second gave $second</p>$absolute</details>
+<h3>2. Which Base layer was most informative?</h3><p>The smallest observed error was $layermae at layer $layer. Selecting a layer using inner validation gave MAE $selected. Report the validation-selected result for deployment. Choosing the best layer after inspecting test scores is exploratory.</p>
+<details><summary>Inspect all 12 layer probes</summary>$probes</details>
+<h3>3. Can predictions recover the observed group difference?</h3>
+<p>The mean change was $gain points greater in the primed cohort (listener bootstrap 95% interval $gci). The table resamples both listeners and passages. The models in this table omit the protocol label at prediction time. Cohort, timing and presentation order can also explain group differences.</p>$gaps
+<h3>4. How well do predictions transfer?</h3><p>Each column reports MAE under a separate test design. Holding out both groups of observations is the primary analysis.</p>$transfer
+<h3>5. Does a larger encoder help?</h3><p>All four probes use changes in the final layer. Base versus XTiny yielded $size_test</p>$sizes
+</section>
+<section id="checks"><div class="kicker">Ablations and controls</div><h2>Which choices matter?</h2><p>$ctrl The shifted-label control preserves each training listener’s mean. One circular shift is a diagnostic only. The quality-only prediction tests whether recording artifacts could explain performance.</p>$ablations
+<p class="note">The two-sided p-values in this table are corrected across the component tests. Δ MAE favors the proposed method when positive.</p>
+<h3>Models with access to the first rating</h3><p>The first rating is part of the target. These comparisons measure the added value of MEG when that rating is already known. Against the first rating alone, the combined method gave $extra</p>$privileged</section>
+<section id="methods"><div class="kicker">Independent checks</div><h2>Data and inference limits</h2>
+<p>The audit verified 37 listeners, 36 passages per listener and 3,996 held-out rows across three designs. All 29 outer splits and their inner partitions passed group-separation checks. Training means and medians were recalculated separately for each fold.</p>
+<p>There were $n_bad presentations with at least one marked or flat channel out of 2,664. The largest count was $max_bad of 157. The maximum clipped fraction was $clipped. The number of missing head transforms was $no_head. Exact acoustic onset latency remains unverified.</p>
+<p>The crossed intervals use 9,999 resamples. Sign-flip tests use 49,999 draws. Intervals and tests condition on fitted predictions and overlapping training folds. Treat them as exploratory. Unknown exposure during encoder pretraining limits claims about generalization.</p>
+<p>Ratings range from 0 to 5. Treating a difference as numeric assumes equal spacing. The score describes a change after both recordings have been observed. It cannot establish a causal priming effect or forecast an individual’s response before the second presentation.</p></section>
+<section id="tables"><div class="kicker">Supplement</div><h2>Complete comparison tables</h2>
+<details><summary>All main-group gain scores for the joint holdout</summary>$full</details>
+<details><summary>All $tests paired contrasts and multiplicity corrections</summary>$full_tests</details>
+<p class="note">The audit recomputed $metrics table entries for MAE and checked all paired differences and Holm adjustments. Open the study archive for participant scores, raw predictions, split manifests, figures and numerical tables.</p></section>
+<footer>Source data by Karunathilake, Kulasingham and Simon · <a href="https://doi.org/10.5061/dryad.sbcc2frd6">Dryad</a> · <a href="https://doi.org/10.1073/pnas.2309166120">Study</a><br>Results.zip SHA-256 &nbsp; <code>$sha</code></footer>
+</main></body></html>
