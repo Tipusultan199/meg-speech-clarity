@@ -1,0 +1,72 @@
+{
+  "omni": {
+    "repo": "braindecode/brainomni-base-pretrained",
+    "revision": "0d27b3b76d3b1aab22c87c6d749fb8f9a644318e",
+    "files": {
+      "model.safetensors": {
+        "sha256": "4fa7f136fb671728376b857baf6423197324b2f8717c24f10424ff6e5823902f",
+        "size": 170806328
+      },
+      "config.json": {
+        "sha256": "b750d4d0967315fea80852ab1b690761feca88a1f89b7c1c14392942c1a71481",
+        "size": 7457
+      }
+    }
+  },
+  "xtiny": {
+    "repo": "facebook/universal-brain-xtiny",
+    "revision": "7efc94d6b562e96b2ac4f0c1746153bc999e8488",
+    "files": {
+      "model.safetensors": {
+        "sha256": "57b0999d1c163b94de88ecc70562335cf16bbb06eb00045925e2d22d3e54a304",
+        "size": 184541024
+      },
+      "config.json": {
+        "sha256": "4216eee2d228796e5fb1a997e6bd32ad3995369b46a2864a93559e411a5667fb",
+        "size": 56722
+      }
+    }
+  },
+  "tiny": {
+    "repo": "facebook/universal-brain-tiny",
+    "revision": "ff11aae548ba58e318f041e2aed581ee69f85383",
+    "files": {
+      "model.safetensors": {
+        "sha256": "742cbbc2204b4439769296f3aa5e1081d295b8fcfd74ca369e690f3f6d9f100b",
+        "size": 199851968
+      },
+      "config.json": {
+        "sha256": "9536e5d5d472cd0af1983162c87916c95147444831162b947540f628f3e7abfa",
+        "size": 56723
+      }
+    }
+  },
+  "small": {
+    "repo": "facebook/universal-brain-small",
+    "revision": "06466d9424becca14997151837f888865ccfa0f7",
+    "files": {
+      "model.safetensors": {
+        "sha256": "ad0119b9829333d20a0f6679ffac7dc887fb1924359e020f0d91031762672351",
+        "size": 264623160
+      },
+      "config.json": {
+        "sha256": "58dcf746269195ad181af1ae387fb6576a8205ff67982d54a1454dd8cd67a100",
+        "size": 56725
+      }
+    }
+  },
+  "base": {
+    "repo": "facebook/universal-brain-base",
+    "revision": "dacd78fe5461a94a094c3fbba84858eff74de3a7",
+    "files": {
+      "model.safetensors": {
+        "sha256": "43ff00ec3aa96ea2756def8be94512de01d24df99c53ed02903253e7ef3aad83",
+        "size": 521567528
+      },
+      "config.json": {
+        "sha256": "e60b67f7346927e7e781cdba48a7d1071793f8095f23703b0cd9bbc25a21b8fb",
+        "size": 56728
+      }
+    }
+  }
+}
